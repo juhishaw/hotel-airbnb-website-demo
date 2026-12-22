@@ -30,9 +30,11 @@
 
 ## Walkthrough
 
-<a href="docs/palash-retreat-walkthrough-720p.mp4"><img src="docs/images/walkthrough.webp" width="100%" alt="Animated preview: browsing stays, switching to dark mode and Hindi, picking dates, and booking on a phone"></a>
+<img src="docs/images/walkthrough.webp" width="100%" alt="Animated preview: browsing stays, switching to dark mode and Hindi, picking dates, and booking on a phone">
 
-<p align="center"><a href="docs/palash-retreat-walkthrough-720p.mp4"><b>Watch the full captioned video</b></a> (1 min 36 s, no sound) or get it in <a href="docs/palash-retreat-walkthrough.mp4">full HD</a></p>
+**Full video, with captions** (1 min 36 s, no sound). Also in [full HD](docs/palash-retreat-walkthrough.mp4?raw=true).
+
+https://github.com/user-attachments/assets/5eee448a-e8a5-4730-8443-5a1f2499a34b
 
 ## What it does
 
