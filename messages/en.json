@@ -1,0 +1,394 @@
+{
+  "content": {
+    "brand": {
+      "name": "Palash Retreat",
+      "place": "Sohna, Haryana"
+    },
+    "seo": {
+      "title": "Palash Retreat | Farm stay near Delhi NCR",
+      "description": "A working farm in the Aravalli foothills, 90 minutes from Delhi. Three private stays, a pool and food from our own fields. Book direct for the best price."
+    },
+    "hero": {
+      "title": "A quiet farm, 90 minutes from Delhi",
+      "text": "Three private stays on twelve acres in the Aravalli foothills, with a pool, a kitchen garden and very little phone signal by the mango trees."
+    },
+    "story": {
+      "title": "Named after the tree that sets the hills on fire each spring",
+      "paragraphs": [
+        "For two weeks every March, the palash trees around the farm drop their leaves and turn completely orange. My grandfather bought this land because of them.",
+        "We still farm most of it: mustard in winter, vegetables all year, mangoes in June. The rest is for guests who want to sleep late, eat well and walk somewhere without traffic."
+      ],
+      "signature": "Meera and Kabir, your hosts",
+      "facts": [
+        { "value": "12 acres", "label": "of working farm" },
+        { "value": "3 stays", "label": "never more than 16 guests" },
+        { "value": "90 min", "label": "from central Delhi" }
+      ]
+    },
+    "stays": {
+      "palash-farmhouse": {
+        "name": "Palash Farmhouse",
+        "summary": "The whole house, for families and friends who want one long table.",
+        "description": "Four bedrooms around a double-height living room, with a deep verandah facing the old neem tree. The kitchen is yours to use, or our cook will take over. The pool is a two-minute walk through the garden.",
+        "features": ["Private lawn and fire pit", "Full kitchen, cook on request", "Four en-suite bedrooms", "Verandah dining for twelve", "Air conditioning throughout", "Pets welcome"]
+      },
+      "neem-cottage": {
+        "name": "Neem Cottage",
+        "summary": "Two bedrooms and a garden wall, set apart from everything else.",
+        "description": "Built in teak and lime plaster at the quiet end of the farm. Wide windows open onto the vegetable beds, so breakfast is usually something you watched being picked.",
+        "features": ["Private walled garden", "Two bedrooms, king and twin", "Walk-in rain shower", "Tea and coffee corner", "Air conditioning", "Breakfast included"]
+      },
+      "amaltas-suite": {
+        "name": "Amaltas Suite",
+        "summary": "Morning light, a teak bed and the pool outside your door.",
+        "description": "Our smallest stay and the one couples come back to. The suite faces east, so the sun arrives early, and thick curtains are there for when you would rather it didn't.",
+        "features": ["Steps from the pool", "King bed in solid teak", "Work desk and fast Wi-Fi", "Private sit-out", "Air conditioning", "Breakfast included"]
+      }
+    },
+    "amenities": {
+      "title": "What's here for you",
+      "text": "Included with every stay, unless we say otherwise.",
+      "items": [
+        { "icon": "pool", "title": "Spring-fed pool", "text": "Open from 7 am to 9 pm, with a shallow end for children." },
+        { "icon": "food", "title": "Farm kitchen", "text": "Breakfast from our own fields. Lunch and dinner from ₹650 a person." },
+        { "icon": "garden", "title": "Pick your own", "text": "Take a basket to the vegetable beds whenever you like." },
+        { "icon": "fire", "title": "Evening bonfire", "text": "Lit at sunset from October to March." },
+        { "icon": "yoga", "title": "Morning yoga", "text": "Saturdays and Sundays at 7 am, on the pool deck." },
+        { "icon": "power", "title": "Full power backup", "text": "Air conditioning and Wi-Fi keep running through cuts." },
+        { "icon": "parking", "title": "Free parking", "text": "Gated space for ten cars, with an EV charging point." },
+        { "icon": "pets", "title": "Pets welcome", "text": "Dogs stay free at the Farmhouse. Ours are friendly." }
+      ]
+    },
+    "gallery": {
+      "title": "A look around",
+      "text": "Select any photo to see it larger."
+    },
+    "photos": {
+      "hero": "Swimming pool with loungers, a low stone wall and tall cypress trees",
+      "story": "A hand planting young seedlings into dark soil",
+      "farmhouse": "The farmhouse at dusk, lit from inside, with a large tree in front",
+      "farmhouseLiving": "Double-height living room with timber beams and garden windows",
+      "farmhouseLounge": "Sunlit lounge with leather chairs, plants and framed prints",
+      "cottage": "Bedroom with warm timber walls and a window onto the garden",
+      "cottageBath": "Bathroom with a freestanding tub and a walk-in shower",
+      "cottageGreenhouse": "Greenhouse full of climbing vegetables and herbs",
+      "suite": "Teak bed with white linen in morning sunlight",
+      "suitePlants": "Bedroom corner with hanging plants and orange cushions",
+      "harvest": "Freshly picked gourds, carrots and red chillies in baskets",
+      "fields": "Sun setting over a golden wheat field",
+      "yoga": "A person meditating on a wooden deck at sunrise",
+      "bonfire": "Guests sitting around a bonfire under the trees at night",
+      "paneer": "Paneer curry in a copper bowl with papad",
+      "rows": "Long green rows of crops with hills behind"
+    },
+    "reviews": {
+      "title": "What guests remember",
+      "items": [
+        { "quote": "We came for one night and called on the way home to book again. The children still talk about picking their own carrots.", "name": "Ananya S.", "detail": "Gurugram, stayed at Palash Farmhouse" },
+        { "quote": "Best sleep I have had in months. Nobody rushed us, and dinner was the best dal I have eaten outside my mother's kitchen.", "name": "Rohan M.", "detail": "Delhi, stayed at Amaltas Suite" },
+        { "quote": "Booking direct was easy, and Kabir sent directions on WhatsApp before we had even asked.", "name": "Farah and Dev", "detail": "Noida, stayed at Neem Cottage" }
+      ]
+    },
+    "location": {
+      "title": "Close enough for a Friday evening",
+      "text": "We are off the Gurugram–Sohna road, where the Aravallis begin. The last two kilometres are a good unpaved lane, fine for any car.",
+      "address": "Palash Retreat, Damdama Lake Road, near Sohna, Haryana 122102",
+      "distances": [
+        { "place": "Gurugram, Golf Course Road", "time": "50 min" },
+        { "place": "Delhi airport (T3)", "time": "1 hr 10 min" },
+        { "place": "Connaught Place, Delhi", "time": "1 hr 30 min" },
+        { "place": "Noida, Sector 18", "time": "1 hr 45 min" }
+      ]
+    },
+    "faq": {
+      "title": "Good to know",
+      "items": [
+        { "q": "What is your cancellation policy?", "a": "Cancel up to 7 days before check-in for a full refund. Within 7 days we refund half, or move your dates once for free." },
+        { "q": "When are check-in and check-out?", "a": "Check-in is from 2 pm and check-out is by 11 am. If nobody is arriving that day, you are welcome to stay longer." },
+        { "q": "Are meals included?", "a": "Breakfast is included at Neem Cottage and Amaltas Suite. At the Farmhouse you can cook for yourself or book our cook. Our kitchen is vegetarian, and you are free to bring other food to the Farmhouse." },
+        { "q": "Can we hold a small celebration?", "a": "Yes, birthdays and family lunches for up to 25 people at the Farmhouse. Music moves indoors at 10 pm. Message us first so we can plan it." },
+        { "q": "Is the farm suitable for older guests?", "a": "Amaltas Suite and the Farmhouse ground floor have step-free entry and a grab bar in the shower. Garden paths are gravel, so tell us if you would like a room close to parking." },
+        { "q": "What ID do you need?", "a": "A government photo ID for every adult at check-in. Guests from abroad need a passport and visa." }
+      ]
+    },
+    "contact": {
+      "title": "Ask us anything",
+      "text": "Meera or Kabir will answer, usually within the hour between 9 am and 9 pm.",
+      "whatsappMessage": "Hello! I'd like to ask about a stay at Palash Retreat."
+    }
+  },
+  "ui": {
+    "common": {
+      "skipToContent": "Skip to content",
+      "bookNow": "Book your stay",
+      "perNight": "per night",
+      "close": "Close",
+      "nights": { "one": "{count} night", "other": "{count} nights" },
+      "guests": { "one": "{count} guest", "other": "{count} guests" },
+      "bedrooms": { "one": "{count} bedroom", "other": "{count} bedrooms" },
+      "bathrooms": { "one": "{count} bathroom", "other": "{count} bathrooms" },
+      "area": "{count} sq ft",
+      "upToGuests": "Up to {count} guests",
+      "newTab": "opens in a new tab",
+      "loading": "Loading…"
+    },
+    "header": {
+      "home": "{name}, home page",
+      "mainNavigation": "Main",
+      "menu": "Menu",
+      "nav": {
+        "stays": "Stays",
+        "farm": "The farm",
+        "gallery": "Gallery",
+        "location": "Location",
+        "faq": "Good to know"
+      },
+      "call": "Call {phone}",
+      "switchLanguage": "Switch language to",
+      "toDark": "Switch to dark theme",
+      "toLight": "Switch to light theme"
+    },
+    "footer": {
+      "contact": "Contact",
+      "explore": "Explore",
+      "ownerLogin": "Owner login",
+      "rights": "© {year} {name}",
+      "demo": "Demo website. {name}, its hosts and its reviews are fictional."
+    },
+    "whatsapp": {
+      "label": "Chat on WhatsApp"
+    },
+    "home": {
+      "search": {
+        "label": "Check availability",
+        "stay": "Stay",
+        "guests": "Guests",
+        "submit": "See available dates"
+      },
+      "staysTitle": "Three places to stay",
+      "staysText": "Prices are per night for the whole place, before tax.",
+      "viewStay": "View {name}",
+      "compare": {
+        "title": "Same room, better price when you book here",
+        "text": "Airbnb adds a service fee for guests. We don't. This is {nights} at {stay}:",
+        "caption": "Price comparison for {nights} at {stay}",
+        "item": "Cost",
+        "direct": "Booking direct",
+        "airbnb": "On Airbnb (estimate)",
+        "room": "Room and cleaning",
+        "serviceFee": "Guest service fee",
+        "tax": "GST",
+        "total": "Total",
+        "none": "None",
+        "save": "You save {amount}"
+      },
+      "openPhoto": "View larger: {description}",
+      "previousPhoto": "Previous photo",
+      "nextPhoto": "Next photo",
+      "photoPosition": "Photo {current} of {total}",
+      "galleryDialog": "Photo gallery",
+      "drivingTimes": "Driving times",
+      "showMap": "Show interactive map",
+      "mapTitle": "Map showing the location of {name}",
+      "directions": "Get directions",
+      "call": "Call",
+      "email": "Email"
+    },
+    "stay": {
+      "back": "All stays",
+      "features": "What you get",
+      "goodToKnow": "Before you arrive",
+      "checkIn": "Check-in from {time}",
+      "checkOut": "Check-out by {time}",
+      "cancellation": "Free cancellation up to 7 days before check-in",
+      "cleaningFee": "One-time cleaning fee of {amount}",
+      "taxNote": "GST is added at checkout and shown before you pay.",
+      "checkDates": "Check dates and book",
+      "otherStays": "Other places to stay",
+      "photos": "Photos of {name}"
+    },
+    "booking": {
+      "title": "Book your stay",
+      "metaDescription": "Check live dates and book directly with the hosts.",
+      "steps": {
+        "label": "Booking progress",
+        "position": "Step {current} of {total}",
+        "dates": "Dates",
+        "details": "Your details",
+        "payment": "Payment"
+      },
+      "dates": {
+        "title": "When would you like to come?",
+        "stay": "Stay",
+        "guests": "Guests",
+        "decrease": "Fewer guests",
+        "increase": "More guests",
+        "maxGuests": "This stay sleeps up to {count}.",
+        "checkIn": "Check-in",
+        "checkOut": "Check-out",
+        "choose": "Choose a date",
+        "clear": "Clear dates",
+        "continue": "Continue to your details",
+        "selectFirst": "Choose your check-in and check-out dates to continue."
+      },
+      "calendar": {
+        "label": "Availability calendar",
+        "previousMonth": "Previous month",
+        "nextMonth": "Next month",
+        "keyboardHelp": "Use the arrow keys to move between days, Page Up and Page Down to change month, and Enter to choose.",
+        "available": "available",
+        "unavailable": "unavailable",
+        "checkoutOnly": "available for check-out only",
+        "selectedStart": "selected as check-in",
+        "selectedEnd": "selected as check-out",
+        "inStay": "part of your stay",
+        "legendUnavailable": "Unavailable",
+        "legendSelected": "Your stay",
+        "messages": {
+          "start": "Check-in {date}. Now choose your check-out date.",
+          "complete": "{nights}, {from} to {to}.",
+          "unavailable": "{date} is not available. Please choose another date.",
+          "blockedBetween": "Some nights in between are taken, so we've started again from {date}. Now choose your check-out date.",
+          "tooShort": "The shortest stay is {nights}. Please choose a later check-out date.",
+          "tooLong": "The longest stay you can book online is {nights}. Message us for longer stays.",
+          "cleared": "Dates cleared."
+        }
+      },
+      "summary": {
+        "title": "Price details",
+        "empty": "Choose your dates to see the full price.",
+        "nightsTimesRate": "{rate} × {nights}",
+        "cleaningFee": "Cleaning fee",
+        "tax": "GST ({rate})",
+        "total": "Total",
+        "savings": "You save {amount} vs Airbnb",
+        "savingsNote": "Estimate, based on Airbnb's typical {rate} guest service fee.",
+        "noHidden": "This is everything you pay. No booking fees."
+      },
+      "details": {
+        "title": "Who's coming?",
+        "text": "We use this only for your booking.",
+        "name": "Full name",
+        "email": "Email",
+        "emailHint": "We'll send your confirmation here.",
+        "phone": "Mobile number",
+        "phoneHint": "For directions on the day. Indian numbers don't need +91.",
+        "requests": "Anything we should know?",
+        "optional": "optional",
+        "requestsHint": "Allergies, arrival time, a birthday.",
+        "back": "Back to dates",
+        "continue": "Continue to payment",
+        "errorSummary": { "one": "Please fix {count} field below.", "other": "Please fix {count} fields below." },
+        "errors": {
+          "name": "Enter your full name.",
+          "email": "Enter an email address like name@example.com.",
+          "phone": "Enter a 10-digit mobile number, or include your country code, like +44 20 7946 0958."
+        }
+      },
+      "payment": {
+        "title": "Review and pay",
+        "testMode": "Test mode. No money will be taken and no card details are needed.",
+        "stay": "Stay",
+        "dates": "Dates",
+        "guests": "Guests",
+        "bookedBy": "Booked by",
+        "change": "Change",
+        "changeDates": "Change dates",
+        "changeDetails": "Change details",
+        "pay": "Pay {amount}",
+        "simulateFailure": "Simulate a failed payment",
+        "processing": "Processing your payment…",
+        "secure": "Payments will run through Razorpay: UPI, cards and net banking.",
+        "errors": {
+          "declined": "The payment didn't go through and nothing was charged. Please try again.",
+          "datesTaken": "Someone has just booked these dates. Please choose different ones.",
+          "unknown": "Something went wrong and nothing was charged. Please try again, or message us on WhatsApp."
+        }
+      },
+      "confirmation": {
+        "title": "You're booked, {name}",
+        "text": "We look forward to having you. In a live site, a confirmation would now go to {email}.",
+        "bookingId": "Booking ID",
+        "stay": "Stay",
+        "checkIn": "Check-in",
+        "checkOut": "Check-out",
+        "fromTime": "from {time}",
+        "byTime": "by {time}",
+        "guests": "Guests",
+        "paid": "Total paid",
+        "print": "Print or save as PDF",
+        "message": "Message the hosts",
+        "whatsappMessage": "Hello! I've just booked {stay}, {from} to {to}. My booking ID is {id}.",
+        "home": "Back to home",
+        "notFoundTitle": "We can't find that booking",
+        "notFoundText": "It may have been made in another browser. Message us with your name and dates and we'll look it up.",
+        "notFoundAction": "Start a new booking"
+      }
+    },
+    "admin": {
+      "title": "Bookings and prices",
+      "metaTitle": "Admin",
+      "login": {
+        "title": "Owner login",
+        "text": "See bookings, block dates and change prices.",
+        "password": "Password",
+        "show": "Show password",
+        "submit": "Log in",
+        "error": "That password isn't right. Please try again.",
+        "demoHint": "Demo password: {password}"
+      },
+      "logout": "Log out",
+      "viewSite": "View website",
+      "demoNote": "Demo data is saved in this browser only. Changes here show up on the website straight away.",
+      "reset": "Reset demo data",
+      "resetDone": "Demo data has been reset.",
+      "stats": {
+        "title": "Overview",
+        "upcoming": "Upcoming bookings",
+        "nights": "Nights booked, next 30 days",
+        "revenue": "Upcoming revenue"
+      },
+      "bookings": {
+        "title": "Bookings",
+        "empty": "No bookings yet. New ones will appear here.",
+        "guest": "Guest",
+        "stay": "Stay",
+        "dates": "Dates",
+        "guests": "Guests",
+        "total": "Total",
+        "status": "Status",
+        "id": "Booking ID",
+        "confirmed": "Confirmed",
+        "pending": "Awaiting payment",
+        "completed": "Completed"
+      },
+      "availability": {
+        "title": "Block or open dates",
+        "text": "Select a date to block it. Select it again to open it. Booked nights can't be changed here.",
+        "stay": "Stay",
+        "open": "open",
+        "blocked": "blocked",
+        "booked": "booked",
+        "legendBlocked": "Blocked by you",
+        "legendBooked": "Booked",
+        "nowBlocked": "{date} is now blocked.",
+        "nowOpen": "{date} is now open.",
+        "cannotChange": "{date} is booked and can't be changed."
+      },
+      "rates": {
+        "title": "Prices",
+        "text": "Price per night, before tax.",
+        "field": "{name}, price per night in rupees",
+        "save": "Save",
+        "saveFor": "Save price for {name}",
+        "saved": "{name} is now {amount} per night.",
+        "error": "Enter a whole number between {min} and {max}."
+      }
+    },
+    "notFound": {
+      "title": "This path doesn't lead anywhere",
+      "text": "The page may have moved. The farm is still where it was.",
+      "action": "Back to home"
+    }
+  }
+}
