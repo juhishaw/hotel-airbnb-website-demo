@@ -30,9 +30,9 @@
 
 ## Walkthrough
 
-<a href="docs/palash-retreat-walkthrough.mp4"><img src="docs/images/walkthrough.webp" width="100%" alt="Animated preview: browsing stays, switching to dark mode and Hindi, picking dates, and booking on a phone"></a>
+<a href="docs/palash-retreat-walkthrough-720p.mp4"><img src="docs/images/walkthrough.webp" width="100%" alt="Animated preview: browsing stays, switching to dark mode and Hindi, picking dates, and booking on a phone"></a>
 
-<p align="center"><a href="docs/palash-retreat-walkthrough.mp4"><b>Watch the full captioned video</b></a> (1 min 36 s, no sound)</p>
+<p align="center"><a href="docs/palash-retreat-walkthrough-720p.mp4"><b>Watch the full captioned video</b></a> (1 min 36 s, no sound) or get it in <a href="docs/palash-retreat-walkthrough.mp4">full HD</a></p>
 
 ## What it does
 
