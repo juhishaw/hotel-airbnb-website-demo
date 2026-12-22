@@ -36,7 +36,7 @@ export class DatesTakenError extends Error {
 
 /**
  * Everything the site needs from a backend. The UI only knows this interface, so moving from
- * demo data to a real API means writing one new implementation (see README).
+ * demo data to a real API means writing one new implementation (see docs/GOING-LIVE.md).
  */
 export interface BookingRepository {
   getRates(): Promise<Rates>;

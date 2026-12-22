@@ -38,7 +38,7 @@
 
 ## Going live
 
-- [ ] Real database connected (README, "Connect a database")
+- [ ] Real database connected ([Going live](GOING-LIVE.md), "Connect a database")
 - [ ] Razorpay tested with test keys, then live keys; test-mode note and failure button removed
 - [ ] `ADMIN_PASSWORD`, `ADMIN_SECRET` and `NEXT_PUBLIC_SITE_URL` set
 - [ ] Demo wording removed from `ui.booking.confirmation.text`, `ui.booking.payment.testMode` and `ui.admin.demoNote`

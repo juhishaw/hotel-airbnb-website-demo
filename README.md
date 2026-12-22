@@ -1,16 +1,120 @@
-# Palash Retreat: direct-booking website for stays
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.jpg">
+  <img src="docs/images/banner-light.jpg" alt="Palash Retreat, a direct-booking website for boutique stays, shown on desktop and phone">
+</picture>
 
-A demo booking website for a farm stay near Delhi NCR. Guests check live dates, see the full price and book without Airbnb. Owners manage bookings, dates and prices from a small admin.
+<p align="center">
+  <br>
+  Guests see live dates and the full price, then book without Airbnb.<br>
+  Owners manage bookings, dates and prices from a small admin.
+</p>
 
-It is built to be reskinned: **looks**, **facts** and **words** each live in their own files, so a new client does not mean new components.
+<p align="center">
+  <img alt="Next.js 16" src="https://img.shields.io/badge/Next.js-16-2B211C?style=flat-square&logo=nextdotjs&logoColor=white">
+  <img alt="React 19" src="https://img.shields.io/badge/React-19-2B211C?style=flat-square&logo=react&logoColor=white">
+  <img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-2B211C?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Tailwind CSS 4" src="https://img.shields.io/badge/Tailwind%20CSS-4-2B211C?style=flat-square&logo=tailwindcss&logoColor=white">
+  <img alt="Lighthouse mobile 97 to 100" src="https://img.shields.io/badge/Lighthouse%20mobile-97%20to%20100-A04527?style=flat-square">
+</p>
 
-| To change | Edit |
-| --- | --- |
-| Colours, fonts, corners, spacing | `theme.config.ts` |
-| Phone, prices, rooms, photos, tax, map | `site.config.ts` |
-| Every word on the site | `messages/en.json`, `messages/hi.json` |
+<p align="center">
+  <a href="#walkthrough">Walkthrough</a> ·
+  <a href="#screenshots">Screenshots</a> ·
+  <a href="#run-it">Run it</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="docs/CUSTOMISING.md">Customise</a> ·
+  <a href="docs/GOING-LIVE.md">Go live</a>
+</p>
 
-## Setup
+> Palash Retreat is a fictional farm stay near Delhi NCR. This is a demo: payments are simulated and no real bookings are taken.
+
+## Walkthrough
+
+<a href="docs/palash-retreat-walkthrough.mp4"><img src="docs/images/walkthrough.webp" width="100%" alt="Animated preview: browsing stays, switching to dark mode and Hindi, picking dates, and booking on a phone"></a>
+
+<p align="center"><a href="docs/palash-retreat-walkthrough.mp4"><b>Watch the full captioned video</b></a> (1 min 36 s, no sound)</p>
+
+## What it does
+
+- **Booking**: a calendar with taken dates crossed out, then guest details, payment and a booking ID
+- **Clear prices**: nights, cleaning fee and GST before payment, with the saving against Airbnb
+- **English and Hindi**: a separate address for each language, with prices and dates formatted to match
+- **Light and dark**: follows the device, and remembers the guest's choice
+- **Owner admin**: view bookings, block dates and change nightly rates
+- **WhatsApp and phone**: one tap to reach the host
+- **Reskinnable**: colours, fonts, facts and words live in config files, not components
+
+## Screenshots
+
+### On a phone
+
+<img src="docs/images/phones.jpg" alt="Four phone screens: home, booking calendar, home in Hindi, and home in dark mode">
+
+### Three looks, one setting
+
+Earthy Luxury, Minimal Mono and Forest. Each has its own fonts, colours, corners and dark mode.
+
+<img src="docs/images/presets.jpg" alt="The home page in the Earthy Luxury, Minimal Mono and Forest themes">
+
+### Browse
+
+<table>
+  <tr>
+    <td width="50%"><a href="docs/screenshots/stays-desktop-light.jpg"><img src="docs/screenshots/stays-desktop-light.jpg" alt="List of stays with prices"></a><br><sub>Every stay, with its price up front</sub></td>
+    <td width="50%"><a href="docs/screenshots/stay-detail.jpg"><img src="docs/screenshots/stay-detail.jpg" alt="Page for one stay"></a><br><sub>A page for each stay</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="docs/screenshots/airbnb-comparison.jpg"><img src="docs/screenshots/airbnb-comparison.jpg" alt="Price comparison with Airbnb"></a><br><sub>What guests save by booking direct</sub></td>
+    <td width="50%"><a href="docs/screenshots/gallery.jpg"><img src="docs/screenshots/gallery.jpg" alt="Photo gallery"></a><br><sub>Gallery for touch, mouse or keyboard</sub></td>
+  </tr>
+</table>
+
+### Book
+
+<table>
+  <tr>
+    <td width="50%"><a href="docs/screenshots/booking-1-dates.jpg"><img src="docs/screenshots/booking-1-dates.jpg" alt="Choosing dates on a calendar"></a><br><sub>1. Pick dates</sub></td>
+    <td width="50%"><a href="docs/screenshots/booking-2-details.jpg"><img src="docs/screenshots/booking-2-details.jpg" alt="Guest details form"></a><br><sub>2. Add details</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="docs/screenshots/booking-3-payment.jpg"><img src="docs/screenshots/booking-3-payment.jpg" alt="Test payment step"></a><br><sub>3. Pay, in test mode</sub></td>
+    <td width="50%"><a href="docs/screenshots/booking-4-confirmed.jpg"><img src="docs/screenshots/booking-4-confirmed.jpg" alt="Booking confirmation with an ID"></a><br><sub>4. Booked</sub></td>
+  </tr>
+</table>
+
+### Manage
+
+<table>
+  <tr>
+    <td width="50%"><a href="docs/screenshots/admin-bookings.jpg"><img src="docs/screenshots/admin-bookings.jpg" alt="Admin list of bookings"></a><br><sub>Bookings</sub></td>
+    <td width="50%"><a href="docs/screenshots/admin-dates-prices.jpg"><img src="docs/screenshots/admin-dates-prices.jpg" alt="Admin calendar and rates"></a><br><sub>Dates and prices</sub></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Dark mode, Hindi and tablet</b></summary>
+<br>
+
+<table>
+  <tr>
+    <td width="50%"><a href="docs/screenshots/home-desktop-dark.jpg"><img src="docs/screenshots/home-desktop-dark.jpg" alt="Home page in dark mode"></a><br><sub>Dark mode</sub></td>
+    <td width="50%"><a href="docs/screenshots/booking-hindi-dark.jpg"><img src="docs/screenshots/booking-hindi-dark.jpg" alt="Booking in Hindi, dark mode"></a><br><sub>Booking in Hindi</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="docs/screenshots/home-hindi-light.jpg"><img src="docs/screenshots/home-hindi-light.jpg" alt="Home page in Hindi"></a><br><sub>Home in Hindi</sub></td>
+    <td width="50%"><a href="docs/screenshots/stays-desktop-dark.jpg"><img src="docs/screenshots/stays-desktop-dark.jpg" alt="Stays in dark mode"></a><br><sub>Stays, dark</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="docs/screenshots/preset-minimal-mono-dark.jpg"><img src="docs/screenshots/preset-minimal-mono-dark.jpg" alt="Minimal Mono in dark mode"></a><br><sub>Minimal Mono, dark</sub></td>
+    <td width="50%"><a href="docs/screenshots/preset-forest-dark.jpg"><img src="docs/screenshots/preset-forest-dark.jpg" alt="Forest in dark mode"></a><br><sub>Forest, dark</sub></td>
+  </tr>
+</table>
+
+<p align="center"><img src="docs/screenshots/tablet-home-light.jpg" width="50%" alt="Home page on a tablet"></p>
+
+</details>
+
+## Run it
 
 Needs Node 22 or newer (`nvm use` picks it up from `.nvmrc`).
 
@@ -31,50 +135,6 @@ Open http://localhost:3000. The admin is at `/admin`; the demo password is `pala
 
 The first run downloads the Google Fonts named in the theme and stores them in `public/fonts`.
 
-## Rebrand for a new client in 10 minutes
-
-1. **Look (2 min).** In `theme.config.ts`, set `activePreset` to `"earthy-luxury"`, `"minimal-mono"` or `"forest"`.
-2. **Facts (3 min).** In `site.config.ts`, update `contact`, `location`, `stays` (prices, guests, fees) and `booking`.
-3. **Photos (2 min).** Put them in `public/images` and point `photos` in `site.config.ts` at them, e.g. `"/images/hero.jpg"`.
-4. **Words (3 min).** In `messages/en.json` and `hi.json`, edit the `content` block. The `ui` block (buttons, labels) can stay.
-5. Run `npm run check:contrast && npm run typecheck`, then deploy.
-
-The full list is in [docs/CLIENT-CHECKLIST.md](docs/CLIENT-CHECKLIST.md).
-
-### Change colours
-
-Each preset has `light` and `dark` colours. Start with `accent` and `onAccent` (the text on accent-coloured buttons), then run `npm run check:contrast`, which fails if any pair drops below WCAG AA.
-
-### Change fonts
-
-Add a pairing to `fontPairings` using any Google Fonts name, then use its key in the preset's `fonts`:
-
-```ts
-"lora-inter": {
-  display: { family: "Lora", weights: "400", fallback: "serif" },
-  body: { family: "Inter", weights: "400..600", fallback: "sans-serif" },
-},
-```
-
-`weights` uses Google's format: `"400"`, `"400;600"`, or `"400..600"` for variable fonts. Restart the server to download them.
-
-### Show all three looks to a prospect
-
-Deploy the same code three times and set `NEXT_PUBLIC_THEME_PRESET` to a different preset in each. It overrides `activePreset`.
-
-### Add or rename a room
-
-Room IDs appear in three places: the `StayId` type and `stays` list in `site.config.ts`, and `content.stays` in each messages file. The type checker points out any you miss, including the sample bookings in `src/lib/data/demo-data.ts`.
-
-## Add a language
-
-1. Copy `messages/en.json` to, say, `messages/pa.json` and translate it.
-2. Add it to `locales` in `src/i18n/config.ts`: `pa: { label: "ਪੰਜਾਬੀ", intl: "pa-IN", script: "gurmukhi" }`.
-3. Add it to `dictionaries` in `src/i18n/dictionaries.ts`.
-4. If it uses a new script, add its fonts to `scriptFonts` in `theme.config.ts`. The key must be the Google Fonts subset name (`gurmukhi`, `tamil`, `bengali`…).
-
-URLs, the language switch, the sitemap and SEO tags pick it up from there. English lives at `/`, others at `/hi`, `/pa` and so on.
-
 ## How it works
 
 ```
@@ -94,7 +154,9 @@ src/
   proxy.ts             language routing and the admin guard
 ```
 
-Decisions worth being able to explain:
+<details>
+<summary><b>Design decisions</b></summary>
+<br>
 
 - **Tokens become CSS variables.** `src/lib/theme.ts` turns the preset into variables and Tailwind classes point at them. A tiny script sets light or dark before the first paint, so the page never flashes.
 - **The language is in the URL.** Every page is prerendered per language, so search engines index both, `<html lang>` is always right, and Hindi fonts are only sent to Hindi pages.
@@ -102,62 +164,9 @@ Decisions worth being able to explain:
 - **Dates are strings, not `Date` objects.** A night has no time zone, which avoids the classic off-by-one-day bug.
 - **Demo data lives in the visitor's browser.** Each prospect gets a private sandbox: they can book, then find the booking in the admin, without a server. It is not shared between devices.
 
-## Connect a database
+</details>
 
-The UI only knows the `BookingRepository` interface in `src/lib/data/types.ts`.
-
-1. Create tables for `rates`, `blocked_nights` and `bookings`.
-2. Write `src/lib/data/api-repository.ts`, implementing each method with `fetch` to your own route handlers.
-3. Change the one line in `src/lib/data/index.ts`:
-
-```ts
-export const repository: BookingRepository = apiRepository;
-```
-
-On the server:
-
-- **Prevent double bookings in the database**, not just in code. In Postgres, use an exclusion constraint on the room and date range.
-- **Recalculate the price** with `calculateQuote`. Never trust a total sent by the browser.
-- **Check the admin session** in every route that reads bookings or changes data. The demo has no such routes, so only the page is protected today.
-- `setRate` changes live prices in the browser. The home page's first HTML uses the prices in `site.config.ts`; load them from the database there too.
-
-## Connect Razorpay
-
-`src/lib/payment/types.ts` follows Razorpay's three steps: create an order, open checkout, verify the signature. The demo provider fakes all three. The outline below has not been run against a Razorpay account, so test it with test keys first.
-
-1. Add `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET` and `NEXT_PUBLIC_RAZORPAY_KEY_ID` to `.env.local`, starting with `rzp_test_` keys. The secret must never have the `NEXT_PUBLIC_` prefix.
-2. **Create order**: a route handler that looks up the held booking, recalculates its total and posts it, in paise, to `https://api.razorpay.com/v1/orders`.
-3. **Checkout**: load `https://checkout.razorpay.com/v1/checkout.js` and open it with the order ID. Resolve with the response from `handler`; throw `PaymentDeclinedError` from `modal.ondismiss`.
-4. **Verify**: a route handler that compares the signature with this value:
-
-```ts
-createHmac("sha256", process.env.RAZORPAY_KEY_SECRET!)
-  .update(`${razorpay_order_id}|${razorpay_payment_id}`)
-  .digest("hex");
-```
-
-5. Put the three in a `razorpayProvider` and use it instead of `createDemoProvider` in `src/components/booking/booking-flow.tsx`. Remove the "Simulate a failed payment" button and the test-mode note.
-6. Add a webhook for `payment.captured`, so a booking is confirmed even if the guest closes the tab after paying.
-
-## Admin login
-
-The demo uses one shared password and a signed cookie (`src/lib/auth.ts`). Before real guest data goes behind it, set these, or use an auth provider:
-
-| Variable | Purpose |
-| --- | --- |
-| `ADMIN_PASSWORD` | Replaces the public demo password and hides the hint |
-| `ADMIN_SECRET` | Long random string that signs the session cookie |
-| `NEXT_PUBLIC_SITE_URL` | Public address, for SEO tags and the sitemap |
-| `NEXT_PUBLIC_THEME_PRESET` | Optional. Overrides `activePreset` |
-
-## Accessibility and performance
-
-Measured on 23 December 2026 against the production build on a local machine.
-
-- **axe-core**: 0 violations in 66 scans (3 presets × light and dark × 11 pages and states, on phone and desktop widths).
-- **Keyboard**: a full booking was completed without a mouse in an automated test.
-- **Layout**: no overflow or clipped text on 8 pages at 14 sizes, from 320×568 to 2560×1440, including landscape phones.
-- **Not tested**: a real screen reader. Try VoiceOver or NVDA before calling a client site fully WCAG 2.2 AA; tools cannot check everything.
+## Quality
 
 | Lighthouse, mobile | Performance | Accessibility | Best practices | SEO |
 | --- | --- | --- | --- | --- |
@@ -165,6 +174,17 @@ Measured on 23 December 2026 against the production build on a local machine.
 | Home (Hindi) | 100 | 100 | 100 | 100 |
 | Stay | 100 | 100 | 100 | 100 |
 | Book | 97 | 100 | 100 | 100 |
+
+<details>
+<summary><b>How this was measured, and contrast ratios</b></summary>
+<br>
+
+Measured on 23 December 2026 against the production build on a local machine.
+
+- **axe-core**: 0 violations in 66 scans (3 presets × light and dark × 11 pages and states, on phone and desktop widths).
+- **Keyboard**: a full booking was completed without a mouse in an automated test.
+- **Layout**: no overflow or clipped text on 8 pages at 14 sizes, from 320×568 to 2560×1440, including landscape phones.
+- **Not tested**: a real screen reader. Try VoiceOver or NVDA before calling a client site fully WCAG 2.2 AA; tools cannot check everything.
 
 Lowest contrast ratios per preset (`npm run check:contrast` prints all of them):
 
@@ -175,6 +195,16 @@ Lowest contrast ratios per preset (`npm run check:contrast` prints all of them):
 | Forest | 5.69 | 7.59 | 4.92 / 7.07 | 3.46 |
 
 Text needs 4.5:1 and outlines need 3:1. "Text on photos" assumes the photo behind is pure white, the worst possible case.
+
+</details>
+
+## Guides
+
+| Guide | For |
+| --- | --- |
+| [Customising](docs/CUSTOMISING.md) | Rebranding in 10 minutes, colours, fonts, rooms, languages |
+| [Going live](docs/GOING-LIVE.md) | Connecting a database and Razorpay, securing the admin |
+| [Client checklist](docs/CLIENT-CHECKLIST.md) | Everything to collect and check for each client |
 
 ## Credits
 
