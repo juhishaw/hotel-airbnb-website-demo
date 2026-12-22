@@ -18,6 +18,10 @@
 </p>
 
 <p align="center">
+  <a href="https://hotel-airbnb-website-demo.vercel.app"><b>Try the live demo</b></a>
+</p>
+
+<p align="center">
   <a href="#walkthrough">Walkthrough</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#run-it">Run it</a> ·
@@ -26,7 +30,7 @@
   <a href="docs/GOING-LIVE.md">Go live</a>
 </p>
 
-> Palash Retreat is a fictional farm stay near Delhi NCR. This is a demo: payments are simulated and no real bookings are taken.
+> Palash Retreat is a fictional farm stay near Delhi NCR. This is a demo: payments are simulated and no real bookings are taken. To look around the [admin](https://hotel-airbnb-website-demo.vercel.app/admin), use the password `palash-demo`.
 
 ## Walkthrough
 
